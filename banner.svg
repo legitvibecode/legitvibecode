@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="38" y1="12" x2="1165" y2="334" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#100C19"/><stop offset=".52" stop-color="#1A1029"/><stop offset="1" stop-color="#090A12"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="210" y1="36" x2="1035" y2="315" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E8D6FF" stop-opacity=".30"/><stop offset=".42" stop-color="#A779E8" stop-opacity=".10"/><stop offset="1" stop-color="#8A5CCB" stop-opacity=".035"/>
+    </linearGradient>
+    <linearGradient id="stroke" x1="172" y1="38" x2="1045" y2="313" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F1E5FF" stop-opacity=".66"/><stop offset=".48" stop-color="#C39AFF" stop-opacity=".30"/><stop offset="1" stop-color="#9E72DF" stop-opacity=".16"/>
+    </linearGradient>
+    <linearGradient id="type" x1="330" y1="103" x2="775" y2="229" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/><stop offset="1" stop-color="#D7B9FF"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0" cy="0" r="1" gradientTransform="matrix(246 154 -170 272 934 60)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A96CFF" stop-opacity=".42"/><stop offset="1" stop-color="#A96CFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0" cy="0" r="1" gradientTransform="matrix(210 122 -140 240 180 316)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7745C4" stop-opacity=".38"/><stop offset="1" stop-color="#7745C4" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur" x="-100" y="-100" width="1400" height="540" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="34"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="340" rx="28" fill="url(#bg)"/>
+  <rect width="1200" height="340" rx="28" fill="url(#glowA)"/>
+  <rect width="1200" height="340" rx="28" fill="url(#glowB)"/>
+  <g filter="url(#blur)" opacity=".8">
+    <path d="M-36 247C125 112 221 132 354 211C487 291 590 302 751 184C912 66 1030 64 1244 138V374H-36V247Z" fill="#7544B6" fill-opacity=".24"/>
+    <path d="M-19 94C122 174 222 221 350 145C478 69 571 42 710 117C849 192 1002 250 1227 120" stroke="#C59AFF" stroke-opacity=".36" stroke-width="34"/>
+  </g>
+  <rect x="34" y="28" width="1132" height="284" rx="26" fill="url(#glass)" stroke="url(#stroke)"/>
+  <rect x="35" y="29" width="1130" height="282" rx="25" stroke="#FFFFFF" stroke-opacity=".08"/>
+  <path d="M60 75C199 18 306 35 424 70" stroke="#FFFFFF" stroke-opacity=".13" stroke-width="2" stroke-linecap="round"/>
+  <path d="M819 286C944 327 1057 304 1131 254" stroke="#CDAAFF" stroke-opacity=".18" stroke-width="2" stroke-linecap="round"/>
+  <g opacity=".9">
+    <rect x="95" y="115" width="72" height="72" rx="22" fill="#C5A0F4" fill-opacity=".16" stroke="#EBDDFF" stroke-opacity=".5"/>
+    <path d="M116 143V159M128 132V170M140 146V156M152 137V165" stroke="#F2E8FF" stroke-width="4" stroke-linecap="round"/>
+    <path d="M106 201H157" stroke="#D7B9FF" stroke-opacity=".48" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <text x="198" y="160" fill="url(#type)" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="58" font-weight="750" letter-spacing="-2.5">legitvibecode</text>
+  <text x="202" y="204" fill="#D7C8E9" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="19" font-weight="500" letter-spacing="2.3">INDEPENDENT DEVELOPER</text>
+  <path d="M202 232H495" stroke="#B98BEF" stroke-opacity=".55" stroke-width="2" stroke-linecap="round"/>
+  <text x="202" y="265" fill="#BFB1CE" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="16" letter-spacing=".4">Privacy · Performance · Open Source</text>
+  <g opacity=".9">
+    <circle cx="1033" cy="117" r="75" fill="#C8A3FF" fill-opacity=".035" stroke="#D9C3FF" stroke-opacity=".2"/>
+    <circle cx="1033" cy="117" r="53" fill="#C8A3FF" fill-opacity=".04" stroke="#D9C3FF" stroke-opacity=".26"/>
+    <circle cx="1033" cy="117" r="30" fill="#D9C3FF" fill-opacity=".07" stroke="#F0E7FF" stroke-opacity=".35"/>
+    <path d="M1033 91V143M1007 117H1059" stroke="#E9DCFF" stroke-opacity=".4" stroke-width="1.5"/>
+    <circle cx="1033" cy="117" r="5" fill="#E7D7FF"/>
+  </g>
+  <text x="1033" y="225" text-anchor="middle" fill="#D0B8EC" fill-opacity=".74" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9" letter-spacing="2">CREATE · BUILD · REPEAT</text>
+</svg>
